@@ -1,0 +1,32 @@
+{
+  "liveServer.settings.donotShowInfoMsg": true,
+  "files.autoSave": "afterDelay",
+  "security.workspace.trust.untrustedFiles": "open",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "diffEditor.ignoreTrimWhitespace": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "workbench.productIconTheme": "a-file-icon-vscode-product-icon-theme",
+  "git.autofetch": true,
+  "editor.fontSize": 20,
+  "editor.codeActionsOnSave": {
+  
+
+  },
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "editor.fontFamily": "JetBrains Mono",
+  "editor.fontLigatures": true,
+  "workbench.colorTheme": "Bearded Theme Black & Ruby",
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.renderLineHighlight": "gutter",
+  "editor.formatOnSave": true
+}
